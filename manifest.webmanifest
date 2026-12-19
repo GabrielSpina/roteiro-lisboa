@@ -1,0 +1,19 @@
+{
+  "name": "Lisboa a pé",
+  "short_name": "Lisboa",
+  "description": "Guia móvel com roteiro e mapas a pé de Lisboa.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f3",
+  "theme_color": "#183f43",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "icon-portugal.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
