@@ -1,7 +1,7 @@
 {
-  "name": "Lisboa a pé",
-  "short_name": "Lisboa",
-  "description": "Guia móvel com roteiro e mapas a pé de Lisboa.",
+  "name": "Portugal histórico",
+  "short_name": "Portugal",
+  "description": "Guia móvel de viagem: Nazaré, Batalha, Óbidos e Lisboa.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
